@@ -45,3 +45,4 @@ desktop.ini
 “@ | Set-Content -Encoding ascii .gitignore
 
 Get-Content .gitignore
+**/*.quarto_ipynb
